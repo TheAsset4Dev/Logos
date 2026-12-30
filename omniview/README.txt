@@ -1,11 +1,12 @@
-EOL OmniView — Brand asset pack
+EOL OmniView logo package
 
-Contents
-- eol-logo.svg: horizontal logo for light login pages (navy lettering and ring).
-- eol-logo-sidebar.svg: horizontal white logo for dark sidebars.
-- eol-logo-compact.svg: compact symbol for collapsed navigation.
-- favicon.ico: 32×32 browser tab icon.
-- brand.conf.php: PHP array returning the brand names, asset filenames, and palette.
+SVG and PNG dimensions:
+- eol-logo.svg / .png: 114 × 30 px (login / light background)
+- eol-logo-sidebar.svg / .png: 91 × 24 px (dark sidebar)
+- eol-logo-compact.svg / .png: 24 × 24 px (collapsed sidebar)
+- favicon.ico: multi-size 16, 24, 32, 48 and 64 px
+- brand.conf.php: constants matching the requested variable names
 
-All SVG assets have transparent backgrounds. The PHP file is a configuration template;
-adjust asset paths to match your application's public directory structure.
+The SVG files are editable vector artwork. The PNG files are raster exports
+at the exact requested pixel dimensions. The logo artwork is newly recreated
+from the visual reference shared in the conversation, not the original GitHub SVGs.
